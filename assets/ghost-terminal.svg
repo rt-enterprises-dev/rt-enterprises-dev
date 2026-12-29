@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Ghost terminal boot sequence</title><desc id="desc">A dark terminal window with an animated cursor and a concise boot sequence.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050a12"/><stop offset="1" stop-color="#0b1b2b"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#15334a" stroke-width="1" opacity=".38"/></pattern>
+</defs>
+<rect width="1200" height="390" rx="18" fill="url(#bg)" stroke="#1b5877" stroke-width="2"/>
+<rect width="1200" height="390" rx="18" fill="url(#grid)"/>
+<path d="M0 58H1200" stroke="#1b5877"/>
+<circle cx="34" cy="29" r="7" fill="#f07178"/><circle cx="60" cy="29" r="7" fill="#e5bd61"/><circle cx="86" cy="29" r="7" fill="#6bc99a"/>
+<text x="112" y="35" fill="#83a9c4" font-family="monospace" font-size="17" letter-spacing="2">GHOST://TERMINAL — SESSION PREVIEW</text>
+<g font-family="monospace" font-size="23">
+ <text x="55" y="112" fill="#5ed7ff">$ initialize --profile ghost</text>
+ <text x="55" y="157" fill="#8eaec4">[ <tspan fill="#71d6a1">OK</tspan> ] identity layer: private</text>
+ <text x="55" y="202" fill="#8eaec4">[ <tspan fill="#71d6a1">OK</tspan> ] principles: loaded</text>
+ <text x="55" y="247" fill="#8eaec4">[ <tspan fill="#71d6a1">OK</tspan> ] curiosity: enabled</text>
+ <text x="55" y="292" fill="#8eaec4">[ <tspan fill="#71d6a1">READY</tspan> ] waiting for the next idea</text>
+ <text x="55" y="345" fill="#5ed7ff">$ <tspan fill="#d4e8f5">build something meaningful</tspan><tspan fill="#7de0ff" filter="url(#glow)">▌<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+</g>
+<path d="M1110 84V306" stroke="#1b5877" stroke-width="2" stroke-dasharray="4 8"/>
+<circle cx="1110" cy="84" r="5" fill="#5ed7ff"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+<text x="1140" y="190" fill="#397c9b" font-family="monospace" font-size="14" text-anchor="middle" transform="rotate(90 1140 190)">GHOST SYSTEM 03</text>
+</svg>
