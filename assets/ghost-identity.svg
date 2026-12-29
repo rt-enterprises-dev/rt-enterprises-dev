@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="t d">
+<title id="t">Ghost identity and terminal log</title><desc id="d">A stylized ghost emblem with restrained glitch animation beside a decorative rotating terminal log.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050a14"/><stop offset="1" stop-color="#0b1b30"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1000" height="260" rx="16" fill="url(#bg)" stroke="#17445d"/>
+<g transform="translate(90 28)" filter="url(#glow)">
+ <path d="M100 8C47 8 20 48 20 98V194L53 174L78 194L102 174L128 194L154 174L180 194V98C180 48 153 8 100 8Z" fill="#071a2a" stroke="#63eaff" stroke-width="4"/>
+ <ellipse cx="72" cy="94" rx="9" ry="14" fill="#9df6ff"/><ellipse cx="128" cy="94" rx="9" ry="14" fill="#9df6ff"/>
+ <path d="M86 130Q100 140 114 130" fill="none" stroke="#9df6ff" stroke-width="3" stroke-linecap="round"/>
+ <path d="M20 70H180M20 146H180" stroke="#ff557e" stroke-width="2" opacity=".7"><animate attributeName="opacity" values="0;.8;0" dur="3.4s" repeatCount="indefinite"/></path>
+ <path d="M30 48H170" stroke="#57f0ff" stroke-width="2" opacity=".5"><animate attributeName="transform" values="translate(0 0);translate(8 4);translate(-5 -2);translate(0 0)" dur="2.8s" repeatCount="indefinite"/></path>
+</g>
+<g font-family="monospace">
+ <text x="360" y="58" fill="#62eaff" font-size="14" letter-spacing="4">IDENTITY // GHOST SIGNAL</text>
+ <text x="360" y="96" fill="#d8faff" font-size="27" font-weight="bold">LOW PROFILE. HIGH CURIOSITY.</text>
+ <rect x="360" y="122" width="570" height="104" rx="8" fill="#030a13" stroke="#1d536c"/>
+ <text x="382" y="150" fill="#70f4c7" font-size="13">$ ghost-log --follow</text>
+ <g fill="#8bb8c8" font-size="13">
+  <text x="382" y="178">[ SYSTEM ] INITIALIZED<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.25;.3;.9;1" dur="8s" repeatCount="indefinite"/></text>
+  <text x="382" y="178" opacity="0">[ MODE ] LEARNING / BUILDING<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.25;.3;.9;1" dur="8s" repeatCount="indefinite"/></text>
+  <text x="382" y="178" opacity="0">[ NEXT ] OBJECTIVE: UNKNOWN<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.25;.3;.55;.6;.9;1" dur="8s" repeatCount="indefinite"/></text>
+ </g>
+ <text x="382" y="205" fill="#527f91" font-size="10">SIMULATED TERMINAL OUTPUT · NOT LIVE ACTIVITY</text>
+</g>
+</svg>
