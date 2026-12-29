@@ -1,4 +1,4 @@
-<!-- GHOST // SYSTEM 3.0 — REVIEW BUILD | NOT YET APPROVED FOR MAIN -->
+<!-- GHOST // SYSTEM 4.0 — REVIEW BUILD | NOT YET APPROVED FOR MAIN -->
 <div align="center">
 
 <img src="assets/ghost-banner.svg" alt="Ghost hacker banner" width="100%" />
@@ -19,10 +19,22 @@
 
 ---
 
+### `ghost://radar`
+
+<div align="center">
+  <img src="assets/ghost-radar.svg" alt="Animated decorative Ghost radar and fictional access panel" width="100%" />
+</div>
+
 ### `terminal://boot`
 
 <div align="center">
   <img src="assets/ghost-terminal.svg" alt="Animated Ghost terminal showing the profile boot sequence" width="100%" />
+</div>
+
+### `ghost://circuit-field`
+
+<div align="center">
+  <img src="assets/ghost-circuit.svg" alt="Animated cyan circuit field with observe, analyze, create motto" width="100%" />
 </div>
 
 ### `whoami`
@@ -38,6 +50,9 @@ I value understanding how things work, building with intention, and keeping the 
 </div>
 
 ### `terminal://principles`
+
+<sub>Decorative interface only: the radar, access panel, and status lights do not monitor systems or indicate real security events.</sub>
+
 
 ```bash
 $ focus --list
