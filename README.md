@@ -19,6 +19,12 @@
 
 ---
 
+### `ghost://identity`
+
+<div align="center">
+  <img src="assets/ghost-identity.svg" alt="Glitch-style Ghost emblem and simulated terminal log" width="100%" />
+</div>
+
 ### `ghost://radar`
 
 <div align="center">
