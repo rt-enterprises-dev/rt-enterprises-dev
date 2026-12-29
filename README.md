@@ -1,13 +1,15 @@
-<!-- GHOST / PROFILE README -->
+<!-- GHOST // SYSTEM 2.0 — REVIEW BRANCH -->
 <div align="center">
 
-<img src="assets/ghost-banner.svg" alt="Ghost hacker — anonymous by design" width="100%" />
+<img src="assets/ghost-banner.svg" alt="Ghost hacker banner" width="100%" />
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=9BCBFF&center=true&vCenter=true&width=760&lines=%5B+IDENTITY%3A+PRIVATE+%5D;OBSERVE.+LEARN.+BUILD.;THINK+IN+SYSTEMS.;CURIOSITY+IS+THE+EXPLOIT._" alt="Animated terminal typing line" />
-</a>
+<img src="assets/ghost-avatar.svg" alt="Ghost avatar" width="112" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=800&color=9BCBFF&center=true&vCenter=true&width=760&lines=%5B+IDENTITY%3A+PRIVATE+%5D;OBSERVE.+LEARN.+BUILD.;THINK+IN+SYSTEMS.;CURIOSITY+IS+THE+EXPLOIT._" alt="Animated terminal identity" />
 
 <br/>
 
@@ -23,35 +25,57 @@ A curious mind exploring the space where software, systems, and creative problem
 
 I value understanding how things work, building with intention, and keeping the details sharp.
 
-### `areas_of_interest`
+### `terminal://about`
 
-- Software development and system design
-- Cybersecurity and ethical security research
-- Automation and practical problem-solving
-- Emerging technology
+```bash
+$ whoami
+anonymous_builder
 
-### `principles.exe`
+$ focus --list
+software-systems
+ethical-security-research
+automation
+creative-problem-solving
 
-```text
-[01] Stay curious.
-[02] Understand the system before changing it.
-[03] Build responsibly.
-[04] Learn continuously.
-[05] Let the work speak.
+$ principles --load
+[+] Stay curious.
+[+] Understand before changing.
+[+] Build responsibly.
+[+] Let the work speak.
 ```
 
-### `current_status`
+### `github://telemetry`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=rt-enterprises-dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=9BCBFF&text_color=B8C7D9&icon_color=62C8F5&ring_color=62C8F5&include_all_commits=true" alt="GitHub activity statistics" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rt-enterprises-dev&layout=compact&hide_border=true&bg_color=00000000&title_color=9BCBFF&text_color=B8C7D9&langs_count=6" alt="Public language statistics" width="40%" />
+
+</div>
+
+### `activity://contributions`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/rt-enterprises-dev/rt-enterprises-dev/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
+
+<sub>Generated automatically by GitHub Actions. First run creates the animation.</sub>
+
+</div>
+
+### `system.log`
 
 ```yaml
 identity: private
 status: learning_and_building
 mindset: observe / analyze / create
+security: ethical_only
 next_move: unknown_
 ```
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070D,50:101B2B,100:16314A&height=2&section=footer" width="100%" alt="" />
+<img src="assets/ghost-footer.svg" alt="Animated Ghost signal footer" width="100%" />
 
 <sub>NO NOISE. NO TRACE. JUST PROGRESS.</sub>
 
