@@ -48,8 +48,8 @@ $ principles --load
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rt-enterprises-dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=9BCBFF&text_color=B8C7D9&icon_color=62C8F5&ring_color=62C8F5&include_all_commits=true" alt="GitHub activity statistics" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rt-enterprises-dev&layout=compact&hide_border=true&bg_color=00000000&title_color=9BCBFF&text_color=B8C7D9&langs_count=6" alt="Public language statistics" width="40%" />
+<img src="https://github-stats-extended.vercel.app/api?username=rt-enterprises-dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=9BCBFF&text_color=B8C7D9&icon_color=62C8F5&ring_color=62C8F5&include_all_commits=true" alt="GitHub activity statistics" width="49%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rt-enterprises-dev&layout=compact&hide_border=true&bg_color=00000000&title_color=9BCBFF&text_color=B8C7D9&langs_count=6" alt="Public language statistics" width="40%" />
 
 </div>
 
@@ -57,9 +57,7 @@ $ principles --load
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rt-enterprises-dev/rt-enterprises-dev/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
-
-<sub>Generated automatically by GitHub Actions. First run creates the animation.</sub>
+<sub>Contribution animation will appear here after the first successful GitHub Actions run.</sub>
 
 </div>
 
