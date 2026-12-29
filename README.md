@@ -57,7 +57,7 @@ $ principles --load
 
 <div align="center">
 
-<sub>Contribution animation will appear here after the first successful GitHub Actions run.</sub>
+<img src="https://raw.githubusercontent.com/rt-enterprises-dev/rt-enterprises-dev/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
 
 </div>
 
